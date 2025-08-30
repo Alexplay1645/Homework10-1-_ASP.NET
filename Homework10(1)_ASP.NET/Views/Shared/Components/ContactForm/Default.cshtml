@@ -1,0 +1,21 @@
+﻿@model BookStore.Models.ContactFormModel
+
+<form method="post" asp-controller="Home" asp-action="SubmitContact">
+    <div>
+        <label>Имя</label>
+        <input type="text" name="Name" required />
+    </div>
+    <div>
+        <label>Email</label>
+        <input type="email" name="Email" required />
+    </div>
+    <div>
+        <label>Сообщение</label>
+        <textarea name="Message" required></textarea>
+    </div>
+    <div>
+        <label>Введите код с картинки: <strong>@ViewBag.Captcha</strong></label>
+        <input type="text" name="CaptchaCode" required />
+    </div>
+    <button type="submit">Отправить</button>
+</form>

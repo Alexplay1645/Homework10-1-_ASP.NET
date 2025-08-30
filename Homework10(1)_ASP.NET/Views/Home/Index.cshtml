@@ -1,0 +1,8 @@
+﻿<h1>Контактная форма</h1>
+
+@if (ViewBag.Error != null)
+{
+    <p style="color:red">@ViewBag.Error</p>
+}
+
+@await Component.InvokeAsync("ContactForm")
